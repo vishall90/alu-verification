@@ -1,0 +1,10 @@
+# Simulation binaries
+alu_sim
+alu_rtl_sim
+
+# Waveforms
+*.vcd
+
+# Logs / temp
+*.log
+*.out
